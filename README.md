@@ -1,6 +1,6 @@
 # Alejandro Soto Franco
 
-I implement mathematics. Differential geometry, stochastic analysis and PDE theory, as Rust libraries you can run, Lean developments you can check, and GPU compilers for enhanced performance.
+I implement mathematics. Differential geometry, stochastic analysis and PDE theory, as Rust libraries you can run, Lean developments you can check, and GPU compilers for performance.
 
 Founding Principal at [Holonomy Securities](https://holonomysecurities.com), a three-person team building systematic trading engines on a shared platform substrate. Currently engaged in two long-term contracts in CFD and ML for oil and gas engineering design firms. Previously a trading strategies developer at Anti Capital in New York. BS/MSE Biomedical Engineering, Johns Hopkins University.
 
@@ -13,7 +13,7 @@ Founding Principal at [Holonomy Securities](https://holonomysecurities.com), a t
 
 | Repository | Language | What it does |
 |---|---|---|
-| [`proofsense`](https://github.com/alejandro-soto-franco/proofsense) | Rust + Lean 4 | Proof-linting. Lean answers whether a proof typechecks; proofsense answers whether it matches the source it claims to formalise. The English rendering is a deterministic fold over the declaration's own type expression, so a model never writes the claim it judges. |
+| [`proofsense`](https://github.com/alejandro-soto-franco/proofsense) | Rust + Lean 4 | Proof-linting. Lean answers whether a proof typechecks; proofsense answers whether it matches the source it claims to formalise. The English rendering is a deterministic fold over the declaration's own type expression. A model never writes the claim it judges. |
 | [`EllipticPDE`](https://github.com/alejandro-soto-franco/EllipticPDE) | Lean 4 | Second-order elliptic equations on Mathlib: existence and uniqueness, the Gårding inequality, the Fredholm alternative, spectral compactness, interior $H^2$ regularity. No `sorry`; axioms limited to the standard three. |
 | [`Meridian`](https://github.com/alejandro-soto-franco/Meridian) | Lean 4 | Metaprogramming toolkit: sorry inventory with Mathlib `DiscrTree` coverage, dependency graphs, gap reports, counterexample search, type-class diagnostics, IDA* proof search. |
 | [`meridian-vscode`](https://github.com/alejandro-soto-franco/meridian-vscode) | TypeScript | VS Code extension over Meridian. |
@@ -39,7 +39,7 @@ Founding Principal at [Holonomy Securities](https://holonomysecurities.com), a t
 
 Upstream compiler work on [NVIDIA/cuda-rust](https://github.com/NVIDIA/cuda-rust) is listed below.
 
-## Stochastic analysis, geometry and simulation
+## Stochastic analysis and geometric simulation
 
 <details>
 <summary>9 repositories</summary>
