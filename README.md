@@ -158,7 +158,7 @@ Seven further alakazam.jl merge requests are open. One further cuda-rust pull re
 
 ## Quantitative finance
 
-Private repositories from Holonomy Securities. Colosseum, Polybius, Malliavin and Bismut are no longer active.
+Private repositories from Holonomy Securities. None of these projects is active now.
 
 <details>
 <summary>5 projects</summary>
@@ -169,7 +169,7 @@ Private repositories from Holonomy Securities. Colosseum, Polybius, Malliavin an
 | **Polybius** (inactive) | Binary options engine for prediction markets. Non-stationary SDE models, Kelly sizing, CLOB execution on Polymarket. |
 | **Malliavin** (inactive) | Regime-conditional equity options engine. Directional spreads and volatility selling. |
 | **Bismut** (inactive) | Volatility-surface curvature signals: SSVI fitting, Riemannian curvature extraction, walk-forward backtesting. |
-| **Hsu** | Manifold-valued covariance research. Realised covariance matrices as points on SPD(N) under affine-invariant metrics. |
+| **Hsu** (inactive) | Manifold-valued covariance research. Realised covariance matrices as points on SPD(N) under affine-invariant metrics. |
 
 </details>
 
