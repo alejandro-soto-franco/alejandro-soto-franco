@@ -1,6 +1,6 @@
 # Alejandro Soto Franco
 
-I implement mathematics. Differential geometry, stochastic analysis and PDE theory, as Rust libraries you can run, Lean developments you can check, and GPU compilers for performance. BS/MSE Biomedical Engineering, Johns Hopkins University.
+I implement mathematics. Differential geometry, stochastic analysis and PDE theory, as Rust libraries you can run, Lean developments you can check, and GPU compilers for performance. Quantitative Engineer at Vertex Point Capital. BS/MSE Biomedical Engineering, Johns Hopkins University.
 
 [![Website](https://img.shields.io/badge/sotofranco.dev-000?style=flat-square&logo=vercel&logoColor=white)](https://sotofranco.dev)
 
@@ -158,15 +158,15 @@ Seven further alakazam.jl merge requests are open. One further cuda-rust pull re
 
 ## Quantitative finance
 
-Private repositories under [Holonomy Securities](https://holonomysecurities.com).
+Private repositories from Holonomy Securities. Colosseum and Polybius are no longer active.
 
 <details>
 <summary>5 projects</summary>
 
 | Project | Description |
 |---|---|
-| [**Colosseum**](https://colosseum.holonomysecurities.com) | Multi-asset backtesting and execution platform. WASM strategy sandbox, CLOB-native data, configurable fill models, full audit trail. Rust engine, axum API, Next.js frontend. |
-| **Polybius** | Binary options engine for prediction markets. Non-stationary SDE models, Kelly sizing, CLOB execution. Live on Polymarket. |
+| **Colosseum** (inactive) | Multi-asset backtesting and execution platform. WASM strategy sandbox, CLOB-native data, configurable fill models, full audit trail. Rust engine, axum API, Next.js frontend. |
+| **Polybius** (inactive) | Binary options engine for prediction markets. Non-stationary SDE models, Kelly sizing, CLOB execution on Polymarket. |
 | **Malliavin** | Regime-conditional equity options engine. Directional spreads and volatility selling. |
 | **Bismut** | Volatility-surface curvature signals: SSVI fitting, Riemannian curvature extraction, walk-forward backtesting. |
 | **Hsu** | Manifold-valued covariance research. Realised covariance matrices as points on SPD(N) under affine-invariant metrics. |
